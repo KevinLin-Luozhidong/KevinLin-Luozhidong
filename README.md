@@ -1,6 +1,6 @@
 # Kevin LIN
 
-高中生，做 AI 学习助手 Linverse。没有自己的电脑，用手机指挥 AI 助手写代码、部署上线和修 bug。
+高中生，做 AI 学习助手 Linverse。全程用手机指挥 AI 助手写代码、部署上线和修 bug。
 
 ## 我的网站
 
